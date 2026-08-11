@@ -5,7 +5,7 @@
 **Pure-Mojo tar archive reader and writer, mirroring Python's tarfile. No Python dependencies, no FFI.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
-[![Mojo](https://img.shields.io/badge/Mojo-1.0.0b3%2B_nightly-orange?style=flat-square)](https://mojolang.org)
+[![Mojo](https://img.shields.io/badge/Mojo-1.0-orange?style=flat-square)](https://mojolang.org)
 [![Podcast](https://img.shields.io/badge/Podcast-Chain_of_Thought-purple?style=flat-square)](https://chainofthought.show/?utm_source=github&utm_medium=referral&utm_campaign=repo-readme&utm_content=mojo-tar)
 [![X](https://img.shields.io/badge/X-@ConorBronsdon-black?style=flat-square&logo=x)](https://x.com/ConorBronsdon)
 
@@ -104,11 +104,11 @@ Or with uv:
 
 ```bash
 uv venv
-uv pip install mojo --index https://whl.modular.com/nightly/simple/ --prerelease allow
+uv pip install mojo
 .venv/bin/mojo run -I src test/test_tar.mojo
 ```
 
-Requires a Mojo nightly (`>=1.0.0b3`).
+Requires Mojo 1.0 or newer.
 
 ## Usage
 
@@ -150,7 +150,7 @@ content bytes; empty for directories and links). `TarInfo` fields mirror
 pixi run test
 ```
 
-29 tests cover header and numeric-field parsing, every fixture archive,
+38 tests cover header and numeric-field parsing, every fixture archive,
 GNU long names, pax path override, writer round-trips, base-256 and prefix
 decoding, and clean raises on garbage or truncated input. Fixtures under
 `test/data/` are produced by the system GNU `tar` binary
